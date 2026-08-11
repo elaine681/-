@@ -1,0 +1,6 @@
+{
+  "name": "智能AI客服回答系統",
+  "description": "協助客服人員根據玩家的VIP等級、近期上分紀錄、喜好及問題反應，推論情境並生成適切回覆的AI客服助手。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
